@@ -1,0 +1,1115 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GnG Muqtadir — produksi & Distributor Kandang Kucing, Ayam & Burung </title>
+  <meta name="description" content="produksi dan distributor langsung kandang kucing, kandang ayam lipat/piramida/box, dan sangkar burung berkualitas tinggi untuk petshop, agen petshop, dan peternakan di seluruh Indonesia." />
+
+  <!-- Inter Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              950: '#070e1c',
+              900: '#0f172a',
+              800: '#1e293b',
+              700: '#334155',
+            },
+            amberbrand: {
+              50: '#fffbeb',
+              100: '#fef3c7',
+              400: '#fbbf24',
+              500: '#f59e0b',
+              600: '#d97706',
+            },
+          },
+          boxShadow: {
+            soft: '0 10px 30px -10px rgba(15, 23, 42, 0.12)',
+            card: '0 4px 20px -2px rgba(15, 23, 42, 0.06)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Subtle industrial grid background for hero & factory accents */
+    .bg-industrial-grid {
+      background-image:
+        linear-gradient(to right, rgba(148, 163, 184, 0.09) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(148, 163, 184, 0.09) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f1f5f9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #94a3b8;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #64748b;
+    }
+
+    /* Print styles for catalog download / PDF save */
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+      body {
+        background: #ffffff !important;
+        color: #0f172a !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans antialiased selection:bg-amber-500 selection:text-slate-950">
+
+  <!-- Top Utility Bar -->
+  <div class="bg-navy-950 text-slate-300 text-xs sm:text-sm border-b border-slate-800 no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-4">
+        <span class="inline-flex items-center gap-1.5">
+          <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+          Produksi Langsung GNG MUQTADIR • Kuota Mingguan Terbuka
+        </span>
+        <span class="hidden md:inline text-slate-600">|</span>
+        <span class="hidden md:inline">Pengiriman Kargo Seluruh Indonesia</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="https://wa.me/6281311166227?text=Halo%20Tim%20B2B%20GNG%20Muqtadir%2C%20saya%20ingin%20konsultasi%20harga%20grosir%20kandang." target="_blank" rel="noopener noreferrer" class="hover:text-amber-400 transition font-medium">
+          WA: 0813-1116-6227
+        </a>
+        <a href="#rfq-section" class="text-amber-400 hover:text-amber-300 font-semibold transition">
+          Minta Penawaran →
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Sticky Navigation -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-4">
+      <!-- Brand Logo -->
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-navy-900 text-amber-400 flex items-center justify-center font-extrabold text-lg tracking-tight shadow-sm group-hover:bg-navy-800 transition">
+          GM
+        </div>
+        <div class="leading-tight">
+          <div class="font-extrabold text-navy-900 text-base sm:text-lg tracking-tight">GNG MUQTADIR</div>
+          <div class="text-[11px] sm:text-xs font-medium text-slate-500">PRODUKSI LANGSUNG & Distributor Kandang</div>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-700">
+        <a href="#katalog" class="hover:text-navy-900 transition">Katalog & Kalkulator</a>
+        <a href="#keunggulan-PRODUKSI" class="hover:text-navy-900 transition">Keunggulan PRODUKSI</a>
+        <a href="#jangkauan" class="hover:text-navy-900 transition">Jangkauan & Mitra</a>
+        <a href="#rfq-section" class="hover:text-navy-900 transition">Form RFQ</a>
+      </nav>
+
+      <!-- Header Actions -->
+      <div class="flex items-center gap-2.5">
+        <button id="btn-download-catalog-top" type="button" class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-lg border border-slate-300 text-slate-800 text-sm font-semibold hover:bg-slate-100 transition">
+          <svg class="w-4 h-4 text-slate-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+          </svg>
+          Katalog
+        </button>
+        <a href="https://wa.me/6281311166227?text=Halo%20GNG%20Muqtadir%2C%20saya%20ingin%20order%20B2B%20untuk%20petshop%2Fagen." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-navy-950 text-sm font-bold shadow-sm transition">
+          <span>WhatsApp </span>
+        </a>
+        <button id="mobile-menu-btn" type="button" aria-label="Buka menu" class="lg:hidden p-2.5 rounded-lg border border-slate-200 text-slate-700 hover:bg-slate-100">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-200 bg-white px-4 py-4 space-y-2 text-sm font-semibold text-slate-700">
+      <a href="#katalog" class="block py-2 px-3 rounded-lg hover:bg-slate-100">Katalog & Kalkulator</a>
+      <a href="#keunggulan-PRODUKSI" class="block py-2 px-3 rounded-lg hover:bg-slate-100">Keunggulan PRODUKSI</a>
+      <a href="#jangkauan" class="block py-2 px-3 rounded-lg hover:bg-slate-100">Jangkauan & Mitra</a>
+      <a href="#rfq-section" class="block py-2 px-3 rounded-lg hover:bg-slate-100">Form RFQ</a>
+      <button id="btn-download-catalog-mobile" type="button" class="w-full text-left py-2 px-3 rounded-lg bg-slate-100 text-navy-900 font-bold">
+        Unduh / Cetak Ringkasan Katalog
+      </button>
+    </div>
+  </header>
+
+  <!-- 1. HERO SECTION -->
+  <section class="relative bg-navy-900 text-white overflow-hidden bg-industrial-grid">
+    <div class="absolute -top-24 -right-24 w-96 h-96 bg-amber-500/15 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-sky-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24 relative">
+      <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        <!-- Hero Left Copy -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/15 border border-amber-400/30 text-amber-300 text-xs sm:text-sm font-semibold">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+            </svg>
+            Suplier Tangan Pertama Petshop, Agen & Peternakan
+          </div>
+
+          <h1 class="text-3xl sm:text-5xl lg:text-[3.35rem] font-extrabold tracking-tight leading-[1.12]">
+            Kandang Kucing, Ayam &amp; Burung <span class="text-amber-400">Standar PRODUKSI</span> Siap Pasok Nasional
+          </h1>
+
+          <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl">
+            <strong>GNG Muqtadir</strong> memproduksi langsung kandang kucing tingkat, kandang ayam lipat/piramida/box, dan sangkar burung dengan <strong>spot welding presisi</strong>, <strong>las kuat</strong>, serta <strong>oven powder coating anti karat</strong> untuk margin grosir yang konsisten.
+          </p>
+
+          <!-- Primary CTAs -->
+          <div class="flex flex-col sm:flex-row gap-3.5 pt-1">
+            <a
+              href="https://wa.me/6281311166227?text=Halo%20Tim%20B2B%20GNG%20Muqtadir%2C%20mohon%20info%20pricelist%20agen%20%26%20stok%20kandang%20terbaru."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-navy-950 font-extrabold text-sm sm:text-base shadow-lg shadow-amber-500/20 transition"
+            >
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M20.52 3.48A11.82 11.82 0 0012.04 0C5.46 0 .1 5.36.1 11.94c0 2.1.55 4.15 1.6 5.96L0 24l6.28-1.65a11.9 11.9 0 005.76 1.47h.01c6.58 0 11.94-5.36 11.94-11.94 0-3.19-1.24-6.19-3.47-8.4z" />
+              </svg>
+              WhatsApp (0813-1116-6227)
+            </a>
+
+            <button
+              id="btn-download-catalog-hero"
+              type="button"
+              class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/15 border border-white/20 text-white font-bold text-sm sm:text-base transition"
+            >
+              <svg class="w-5 h-5 text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+              </svg>
+              Unduh Katalog
+            </button>
+          </div>
+
+          <!-- Trust Metrics -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 pt-4 border-t border-slate-800">
+            <div class="bg-navy-800/80 border border-slate-700/80 rounded-xl p-4">
+              <div class="text-amber-400 font-extrabold text-xl sm:text-2xl">100% PRODUKSI</div>
+              <div class="text-slate-300 text-xs sm:text-sm mt-0.5">Produksi langsung, harga tier agen &amp; grosir</div>
+            </div>
+            <div class="bg-navy-800/80 border border-slate-700/80 rounded-xl p-4">
+              <div class="text-amber-400 font-extrabold text-xl sm:text-2xl">34+ Provinsi</div>
+              <div class="text-slate-300 text-xs sm:text-sm mt-0.5">Pengiriman kargo darat &amp; laut seluruh Indonesia</div>
+            </div>
+            <div class="bg-navy-800/80 border border-slate-700/80 rounded-xl p-4">
+              <div class="text-amber-400 font-extrabold text-xl sm:text-2xl">Anti Karat</div>
+              <div class="text-slate-300 text-xs sm:text-sm mt-0.5">Powder coating oven &amp; spot welding kuat</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Right Spec Card -->
+        <div class="lg:col-span-5">
+          <div class="bg-white text-slate-900 rounded-2xl p-6 sm:p-7 shadow-2xl border border-slate-200">
+            <div class="flex items-center justify-between pb-4 border-b border-slate-100">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-amber-600">Ringkasan Suplai</span>
+                <h2 class="text-lg sm:text-xl font-extrabold text-navy-900 mt-0.5">Standar Kualitas GNG Muqtadir</h2>
+              </div>
+              <span class="px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold border border-emerald-200">
+                QC Passed
+              </span>
+            </div>
+
+            <ul class="space-y-3.5 py-5 text-sm">
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-lg bg-navy-900 text-amber-400 flex items-center justify-center shrink-0 font-bold text-xs">✓</span>
+                <div>
+                  <div class="font-bold text-navy-900">Kandang Kucing Tingkat &amp; Lipat</div>
+                  <div class="text-slate-600">Tray tatakan tebal, pintu ganda aman, finishing halus untuk display petshop.</div>
+                </div>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-lg bg-navy-900 text-amber-400 flex items-center justify-center shrink-0 font-bold text-xs">✓</span>
+                <div>
+                  <div class="font-bold text-navy-900">Kandang Ayam Lipat, Piramida &amp; Box</div>
+                  <div class="text-slate-600">Kawat galvanis tahan amonia, efisien ongkir kirim lintas pulau.</div>
+                </div>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-lg bg-navy-900 text-amber-400 flex items-center justify-center shrink-0 font-bold text-xs">✓</span>
+                <div>
+                  <div class="font-bold text-navy-900">Sangkar Burung Presisi</div>
+                  <div class="text-slate-600">Jarak jeruji seragam, sambungan rapi, siap jual retail maupun partai.</div>
+                </div>
+              </li>
+            </ul>
+
+            <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 flex items-center justify-between gap-3">
+              <div>
+                <div class="text-xs text-slate-500 font-medium">Minimal Order Agen / Grosir</div>
+                <div class="text-sm font-extrabold text-navy-900">Mulai 10 Unit (Diskon Bertingkat)</div>
+              </div>
+              <a href="#katalog" class="px-3.5 py-2 rounded-lg bg-navy-900 hover:bg-navy-800 text-white text-xs font-bold transition shrink-0">
+                Hitung Harga
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. INTERACTIVE CATALOG & WHOLESALE/AGENT CALCULATOR -->
+  <section id="katalog" class="py-16 sm:py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-amber-600">Katalog PRODUKSI KANDANG &amp; Kalkulator Tier</span>
+          <h2 class="text-2xl sm:text-4xl font-extrabold text-navy-900 mt-1">Produk Unggulan &amp; Estimasi Grosir</h2>
+          <p class="text-slate-600 mt-2 max-w-2xl text-sm sm:text-base">
+            Filter kategori produk sesuai kebutuhan toko atau peternakan Anda, lalu sesuaikan jumlah unit untuk melihat potongan tier agen &amp; distributor.
+          </p>
+        </div>
+
+        <!-- Category Filter Pills -->
+        <div id="category-filters" class="flex flex-wrap gap-2 no-print" role="tablist" aria-label="Filter kategori produk">
+          <button data-category="all" class="filter-btn px-4 py-2.5 rounded-xl text-sm font-bold bg-navy-900 text-white shadow-sm transition">
+            Semua
+          </button>
+          <button data-category="kucing" class="filter-btn px-4 py-2.5 rounded-xl text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">
+            Kandang Kucing
+          </button>
+          <button data-category="ayam" class="filter-btn px-4 py-2.5 rounded-xl text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">
+            Kandang Ayam
+          </button>
+          <button data-category="burung" class="filter-btn px-4 py-2.5 rounded-xl text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">
+            Sangkar Burung
+          </button>
+        </div>
+      </div>
+
+      <!-- Product Grid + Sticky Calculator Layout -->
+      <div class="grid lg:grid-cols-12 gap-8 items-start">
+        <!-- Products (8 cols) -->
+        <div class="lg:col-span-8">
+          <div id="product-grid" class="grid sm:grid-cols-2 gap-5">
+            <!-- Rendered dynamically via JS -->
+          </div>
+        </div>
+
+        <!-- Wholesale / Agent Tier Estimator (4 cols) -->
+        <aside class="lg:col-span-4 lg:sticky lg:top-24 bg-slate-50 border border-slate-200 rounded-2xl p-6 shadow-card">
+          <div class="flex items-center justify-between mb-4">
+            <div>
+              <span class="text-[11px] font-bold uppercase tracking-wider text-amber-600">Kalkulator </span>
+              <h3 class="text-lg font-extrabold text-navy-900">Estimasi Harga Grosir / Agen</h3>
+            </div>
+            <span id="tier-badge" class="px-2.5 py-1 rounded-full text-xs font-extrabold bg-slate-200 text-slate-800">
+              Tier Retail
+            </span>
+          </div>
+
+          <div class="space-y-4 text-sm">
+            <div>
+              <label for="calc-product" class="block font-semibold text-slate-700 mb-1.5">Pilih SKU Produk</label>
+              <select id="calc-product" class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 font-medium text-navy-900 focus:outline-none focus:ring-2 focus:ring-amber-500">
+                <!-- Populated via JS -->
+              </select>
+            </div>
+
+            <div>
+              <div class="flex items-center justify-between mb-1.5">
+                <label for="calc-qty" class="font-semibold text-slate-700">Jumlah Order (Unit)</label>
+                <span id="calc-discount-label" class="text-xs font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded-md">
+                  Diskon 0%
+                </span>
+              </div>
+              <input id="calc-qty" type="number" min="1" max="5000" value="25" class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 font-bold text-navy-900 focus:outline-none focus:ring-2 focus:ring-amber-500" />
+              <div class="grid grid-cols-4 gap-1.5 mt-2 no-print">
+                <button type="button" data-qty="10" class="qty-preset py-1.5 rounded-lg bg-white border border-slate-200 text-xs font-bold text-slate-700 hover:border-navy-900">10</button>
+                <button type="button" data-qty="25" class="qty-preset py-1.5 rounded-lg bg-white border border-slate-200 text-xs font-bold text-slate-700 hover:border-navy-900">25</button>
+                <button type="button" data-qty="50" class="qty-preset py-1.5 rounded-lg bg-white border border-slate-200 text-xs font-bold text-slate-700 hover:border-navy-900">50</button>
+                <button type="button" data-qty="100" class="qty-preset py-1.5 rounded-lg bg-white border border-slate-200 text-xs font-bold text-slate-700 hover:border-navy-900">100+</button>
+              </div>
+            </div>
+
+            <!-- Tier Reference Bar -->
+            <div class="bg-white rounded-xl border border-slate-200 p-3.5 space-y-2">
+              <div class="text-xs font-bold text-slate-500 uppercase tracking-wide">Struktur Tier PRODUKSI</div>
+              <div class="grid grid-cols-3 gap-2 text-center text-xs">
+                <div id="tier-card-1" class="p-2 rounded-lg border border-slate-200 bg-slate-50">
+                  <div class="font-bold text-navy-900">10–24</div>
+                  <div class="text-slate-500">Grosir (-8%)</div>
+                </div>
+                <div id="tier-card-2" class="p-2 rounded-lg border border-slate-200 bg-slate-50">
+                  <div class="font-bold text-navy-900">25–99</div>
+                  <div class="text-slate-500">Agen (-15%)</div>
+                </div>
+                <div id="tier-card-3" class="p-2 rounded-lg border border-slate-200 bg-slate-50">
+                  <div class="font-bold text-navy-900">100+</div>
+                  <div class="text-slate-500">Dist. (-22%)</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Result Box -->
+            <div class="bg-navy-900 text-white rounded-xl p-4 space-y-2">
+              <div class="flex justify-between text-xs text-slate-300">
+                <span>Harga Dasar / Unit</span>
+                <span id="calc-base-price">Rp 0</span>
+              </div>
+              <div class="flex justify-between text-xs text-amber-300 font-semibold">
+                <span>Estimasi Harga Tier / Unit</span>
+                <span id="calc-unit-price">Rp 0</span>
+              </div>
+              <div class="border-t border-slate-700 pt-2 flex justify-between items-baseline">
+                <span class="text-sm font-bold">Estimasi Total</span>
+                <span id="calc-total-price" class="text-xl font-extrabold text-amber-400">Rp 0</span>
+              </div>
+            </div>
+
+            <button
+              id="btn-apply-to-rfq"
+              type="button"
+              class="w-full py-3 px-4 rounded-xl bg-amber-500 hover:bg-amber-400 text-navy-950 font-extrabold text-sm transition shadow-sm"
+            >
+              Masukkan ke Form RFQ →
+            </button>
+            <p class="text-[11px] text-slate-500 leading-relaxed">
+              *Estimasi indikatif sebelum ongkos kirim kargo &amp; PPN/kesepakatan kontrak. Hubungi tim untuk harga partai kontainer.
+            </p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. FACTORY CAPABILITIES -->
+  <section id="keunggulan-PRODUKSI" class="py-16 sm:py-20 bg-navy-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Infrastruktur Manufaktur</span>
+        <h2 class="text-2xl sm:text-4xl font-extrabold mt-1">Keunggulan PRODUKSI GNG Muqtadir</h2>
+        <p class="text-slate-300 mt-2.5 text-sm sm:text-base">
+          Setiap batch produksi melewati proses terukur agar mitra petshop, agen, dan peternakan mendapatkan kestabilan dimensi, daya tahan korosi, serta repeat order yang aman.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-5">
+        <div class="bg-navy-800/90 border border-slate-700/80 rounded-2xl p-5 hover:border-amber-400/60 transition">
+          <div class="w-11 h-11 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center font-extrabold text-lg mb-4">01</div>
+          <h3 class="font-bold text-base text-white">Spot Welding</h3>
+          <p class="text-slate-300 text-xs sm:text-sm mt-2 leading-relaxed">
+            Titik las konsisten dan kuat pada pertemuan kawat sehingga rangka tidak mudah goyah atau lepas.
+          </p>
+        </div>
+
+        <div class="bg-navy-800/90 border border-slate-700/80 rounded-2xl p-5 hover:border-amber-400/60 transition">
+          <div class="w-11 h-11 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center font-extrabold text-lg mb-4">02</div>
+          <h3 class="font-bold text-base text-white">Pressing Presisi</h3>
+          <p class="text-slate-300 text-xs sm:text-sm mt-2 leading-relaxed">
+            Cetakan tekuk dan lipatan presisi membuat kandang mudah dirakit, ditumpuk, serta hemat ruang gudang.
+          </p>
+        </div>
+
+        <div class="bg-navy-800/90 border border-slate-700/80 rounded-2xl p-5 hover:border-amber-400/60 transition">
+          <div class="w-11 h-11 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center font-extrabold text-lg mb-4">03</div>
+          <h3 class="font-bold text-base text-white">Oven Powder Coating</h3>
+          <p class="text-slate-300 text-xs sm:text-sm mt-2 leading-relaxed">
+            Lapisan cat dipanggang suhu tinggi untuk ketahanan gores, UV, dan karat yang jauh lebih awet.
+          </p>
+        </div>
+
+        <div class="bg-navy-800/90 border border-slate-700/80 rounded-2xl p-5 hover:border-amber-400/60 transition">
+          <div class="w-11 h-11 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center font-extrabold text-lg mb-4">04</div>
+          <h3 class="font-bold text-base text-white">Dust Collector</h3>
+          <p class="text-slate-300 text-xs sm:text-sm mt-2 leading-relaxed">
+            Sistem ekstraksi debu terintegrasi menjaga kebersihan permukaan cat agar hasil akhir mulus tanpa bintik.
+          </p>
+        </div>
+
+        <div class="bg-navy-800/90 border border-slate-700/80 rounded-2xl p-5 hover:border-amber-400/60 transition sm:col-span-2 lg:col-span-1">
+          <div class="w-11 h-11 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center font-extrabold text-lg mb-4">05</div>
+          <h3 class="font-bold text-base text-white">Kawat Galvanis</h3>
+          <p class="text-slate-300 text-xs sm:text-sm mt-2 leading-relaxed">
+            Material galvanis pilihan yang tahan kelembapan dan kotoran hewan, ideal untuk iklim tropis Indonesia.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. INDONESIA COVERAGE MAP & PARTNER TESTIMONIALS -->
+  <section id="jangkauan" class="py-16 sm:py-20 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 items-center mb-14">
+        <div class="lg:col-span-6 space-y-4">
+          <span class="text-xs font-bold uppercase tracking-widest text-amber-600">Distribusi Nasional</span>
+          <h2 class="text-2xl sm:text-4xl font-extrabold text-navy-900">Jangkauan Pengiriman Seluruh Indonesia</h2>
+          <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+            Kami melayani pengiriman rutin via ekspedisi kargo darat, truk charter, dan kontainer laut ke hub petshop maupun agen daerah. Klik koridor di bawah untuk melihat estimasi jalur suplai.
+          </p>
+
+          <div id="corridor-list" class="grid sm:grid-cols-2 gap-3 pt-2">
+            <!-- Populated via JS -->
+          </div>
+        </div>
+
+        <!-- Stylized Interactive Indonesia Distribution Map (Inline SVG) -->
+        <div class="lg:col-span-6">
+          <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-card">
+            <div class="flex items-center justify-between mb-3">
+              <div>
+                <div class="text-xs font-bold text-slate-400 uppercase">Peta Koridor Suplai</div>
+                <div id="selected-corridor-title" class="text-base font-extrabold text-navy-900">Jabodetabek &amp; Pulau Jawa</div>
+              </div>
+              <span id="selected-corridor-eta" class="px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-bold">
+                1–3 Hari Kerja
+              </span>
+            </div>
+
+            <svg viewBox="0 0 800 360" class="w-full h-auto rounded-xl bg-sky-50/70 border border-sky-100" role="img" aria-label="Peta jangkauan pengiriman GNG Muqtadir di Indonesia">
+              <!-- Subtle grid lines -->
+              <g stroke="#bae6fd" stroke-width="0.7" opacity="0.55">
+                <line x1="0" y1="90" x2="800" y2="90" />
+                <line x1="0" y1="180" x2="800" y2="180" />
+                <line x1="0" y1="270" x2="800" y2="270" />
+                <line x1="200" y1="0" x2="200" y2="360" />
+                <line x1="400" y1="0" x2="400" y2="360" />
+                <line x1="600" y1="0" x2="600" y2="360" />
+              </g>
+
+              <!-- Sumatra -->
+              <path data-corridor="sumatra" class="map-region cursor-pointer transition hover:opacity-85" fill="#cbd5e1" d="M85,95 L130,85 L185,155 L225,215 L200,235 L155,180 L95,125 Z" />
+              <!-- Jawa -->
+              <path data-corridor="jawa" class="map-region cursor-pointer transition hover:opacity-85" fill="#0f172a" d="M210,235 L295,242 L370,255 L365,270 L285,258 L205,248 Z" />
+              <!-- Kalimantan -->
+              <path data-corridor="kalimantan" class="map-region cursor-pointer transition hover:opacity-85" fill="#cbd5e1" d="M325,115 L410,95 L465,135 L445,205 L365,200 L330,160 Z" />
+              <!-- Sulawesi -->
+              <path data-corridor="sulawesi" class="map-region cursor-pointer transition hover:opacity-85" fill="#cbd5e1" d="M495,135 L535,125 L540,175 L580,195 L560,215 L515,195 L500,235 L482,225 Z" />
+              <!-- Bali & Nusa Tenggara -->
+              <path data-corridor="bali-nusra" class="map-region cursor-pointer transition hover:opacity-85" fill="#cbd5e1" d="M385,264 L445,272 L525,286 L520,296 L440,282 L382,274 Z" />
+              <!-- Papua -->
+              <path data-corridor="papua" class="map-region cursor-pointer transition hover:opacity-85" fill="#cbd5e1" d="M635,165 L725,160 L765,205 L735,245 L665,225 L635,195 Z" />
+
+              <!-- Route Arcs from Jawa Hub -->
+              <path d="M250,242 Q185,175 145,135" fill="none" stroke="#f59e0b" stroke-width="2.2" stroke-dasharray="5 5" />
+              <path d="M275,242 Q345,185 395,155" fill="none" stroke="#f59e0b" stroke-width="2.2" stroke-dasharray="5 5" />
+              <path d="M300,245 Q425,215 520,180" fill="none" stroke="#f59e0b" stroke-width="2.2" stroke-dasharray="5 5" />
+              <path d="M335,255 Q420,272 465,280" fill="none" stroke="#f59e0b" stroke-width="2.2" stroke-dasharray="5 5" />
+              <path d="M315,245 Q520,225 700,200" fill="none" stroke="#f59e0b" stroke-width="2.2" stroke-dasharray="5 5" />
+
+              <!-- Hub Pin -->
+              <circle cx="255" cy="244" r="8" fill="#f59e0b" stroke="#0f172a" stroke-width="2.5" />
+              <text x="255" y="292" text-anchor="middle" font-size="12" font-weight="800" fill="#0f172a">HUB PRODUKSI (JAWA)</text>
+            </svg>
+
+            <p id="selected-corridor-desc" class="text-xs sm:text-sm text-slate-600 mt-3">
+              Pengiriman tercepat dengan armada kargo &amp; truk reguler ke Jakarta, Bekasi, Tangerang, Bandung, Semarang, Surabaya, dan kota besar di Pulau Jawa.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Partner Testimonials -->
+      <div>
+        <div class="flex items-center justify-between mb-6">
+          <h3 class="text-xl sm:text-2xl font-extrabold text-navy-900">Testimoni Mitra Petshop &amp; Agen</h3>
+          <span class="text-xs sm:text-sm font-semibold text-slate-500">Repeat Order Aktif</span>
+        </div>
+        <div class="grid md:grid-cols-3 gap-5">
+          <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-card flex flex-col justify-between">
+            <p class="text-slate-700 text-sm leading-relaxed">
+              “Kandang kucing tingkat dari GNG Muqtadir paling cepat laku di display toko kami. Cat powder coating-nya rata, tidak gampang terkelupas saat dipindah.”
+            </p>
+            <div class="mt-5 pt-4 border-t border-slate-100">
+              <div class="font-bold text-navy-900 text-sm">Rizky Pratama</div>
+              <div class="text-xs text-slate-500">Owner PawHouse Petshop • Surabaya</div>
+            </div>
+          </article>
+
+          <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-card flex flex-col justify-between">
+            <p class="text-slate-700 text-sm leading-relaxed">
+              “Sebagai agen di Sumatra, efisiensi lipatan kandang ayam dan kekuatan spot welding sangat membantu menekan biaya kargo serta komplain pelanggan.”
+            </p>
+            <div class="mt-5 pt-4 border-t border-slate-100">
+              <div class="font-bold text-navy-900 text-sm">Hj. Nurhayati</div>
+              <div class="text-xs text-slate-500">Agen Perlengkapan Ternak • Medan</div>
+            </div>
+          </article>
+
+          <article class="bg-white rounded-2xl border border-slate-200 p-6 shadow-card flex flex-col justify-between">
+            <p class="text-slate-700 text-sm leading-relaxed">
+              “Kualitas sangkar burung dan kandang box ayamnya konsisten antar-batch. Komunikasi tim cepat dan jadwal produksi selalu tepat waktu.”
+            </p>
+            <div class="mt-5 pt-4 border-t border-slate-100">
+              <div class="font-bold text-navy-900 text-sm">Hendro Wijaya</div>
+              <div class="text-xs text-slate-500">Distributor Agro &amp; Aviary • Makassar</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. RFQ FORM (WHATSAPP MESSAGE BUILDER) -->
+  <section id="rfq-section" class="py-16 sm:py-20 bg-white border-t border-slate-200">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-navy-900 text-white rounded-3xl p-6 sm:p-10 shadow-xl">
+        <div class="grid lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-5 space-y-4">
+            <span class="inline-block px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 text-xs font-bold">
+              Request For Quotation (RFQ)
+            </span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold leading-tight">
+              Ajukan Penawaran Grosir &amp; Kontrak Agen
+            </h2>
+            <p class="text-slate-300 text-sm leading-relaxed">
+              Lengkapi kebutuhan usaha Anda. Sistem akan menyusun ringkasan RFQ rapi dan membukanya langsung ke WhatsApp <strong>0813-1116-6227</strong>.
+            </p>
+
+            <div class="bg-navy-800/90 border border-slate-700 rounded-2xl p-4 text-xs space-y-2">
+              <div class="font-bold text-amber-400">Preview Pesan WhatsApp</div>
+              <pre id="rfq-preview" class="whitespace-pre-wrap font-sans text-slate-200 leading-relaxed">Halo Tim GNG Muqtadir, saya ingin mengajukan RFQ...</pre>
+            </div>
+          </div>
+
+          <form id="rfq-form" class="lg:col-span-7 bg-white text-slate-900 rounded-2xl p-6 sm:p-7 space-y-4">
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="rfq-name" class="block text-xs font-bold text-slate-700 mb-1">Nama PIC / Pemilik *</label>
+                <input id="rfq-name" type="text" required placeholder="Contoh: Andi Saputra" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-amber-500" />
+              </div>
+              <div>
+                <label for="rfq-business" class="block text-xs font-bold text-slate-700 mb-1">Nama Petshop / Agen / Usaha *</label>
+                <input id="rfq-business" type="text" required placeholder="Contoh: Berkah Petshop" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-amber-500" />
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="rfq-city" class="block text-xs font-bold text-slate-700 mb-1">Kota / Provinsi Tujuan *</label>
+                <input id="rfq-city" type="text" required placeholder="Contoh: Balikpapan, Kaltim" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-amber-500" />
+              </div>
+              <div>
+                <label for="rfq-role" class="block text-xs font-bold text-slate-700 mb-1">Tipe Mitra</label>
+                <select id="rfq-role" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-amber-500">
+                  <option value="Petshop / Retail">Petshop / Retail</option>
+                  <option value="Agen Daerah">Agen Daerah</option>
+                  <option value="Distributor / Partai">Distributor / Partai</option>
+                  <option value="Peternakan / Breeding">Peternakan / Breeding</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="rfq-sku" class="block text-xs font-bold text-slate-700 mb-1">Produk Utama</label>
+                <select id="rfq-sku" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-amber-500">
+                  <!-- Populated via JS -->
+                </select>
+              </div>
+              <div>
+                <label for="rfq-qty" class="block text-xs font-bold text-slate-700 mb-1">Estimasi Kuantitas (Unit)</label>
+                <input id="rfq-qty" type="number" min="1" value="25" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm font-bold focus:outline-none focus:ring-2 focus:ring-amber-500" />
+              </div>
+            </div>
+
+            <div>
+              <label for="rfq-notes" class="block text-xs font-bold text-slate-700 mb-1">Catatan Warna / Spesifikasi / Jadwal Kirim</label>
+              <textarea id="rfq-notes" rows="3" placeholder="Contoh: Butuh warna hitam doff & putih, kirim via kargo darat/laut." class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-amber-500"></textarea>
+            </div>
+
+            <div id="rfq-feedback" class="hidden rounded-xl px-4 py-2.5 text-xs font-semibold bg-emerald-50 text-emerald-800 border border-emerald-200"></div>
+
+            <div class="flex flex-col sm:flex-row gap-3 pt-1">
+              <button type="submit" class="flex-1 py-3.5 px-5 rounded-xl bg-amber-500 hover:bg-amber-400 text-navy-950 font-extrabold text-sm transition shadow-sm">
+                Kirim RFQ ke WhatsApp
+              </button>
+              <button id="btn-copy-rfq" type="button" class="py-3.5 px-4 rounded-xl border border-slate-300 text-slate-800 hover:bg-slate-100 font-bold text-sm transition">
+                Salin Teks
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-navy-950 text-slate-400 py-10 border-t border-slate-800 no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm">
+      <div>
+        <span class="font-extrabold text-white">GNG MUQTADIR</span> — PRODUKSI &amp; Distributor Kandang Kucing, Ayam &amp; Burung Seluruh Indonesia.
+      </div>
+      <div class="flex items-center gap-5">
+        <a href="#katalog" class="hover:text-amber-400 transition">Katalog</a>
+        <a href="#keunggulan-PRODUKSI" class="hover:text-amber-400 transition">PRODUKSI</a>
+        <a href="https://wa.me/6281311166227" target="_blank" rel="noopener noreferrer" class="text-amber-400 font-semibold hover:underline">
+          0813-1116-6227
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Catalog Summary Modal (Non-alert fallback for catalog download/print) -->
+  <div id="catalog-modal" class="hidden fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-sm flex items-center justify-center p-4 no-print" role="dialog" aria-modal="true" aria-labelledby="catalog-modal-title">
+    <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[85vh] overflow-y-auto p-6 shadow-2xl border border-slate-200">
+      <div class="flex items-start justify-between gap-4 pb-4 border-b border-slate-100">
+        <div>
+          <span class="text-xs font-bold uppercase text-amber-600">Ringkasan Katalog</span>
+          <h3 id="catalog-modal-title" class="text-xl font-extrabold text-navy-900">GNG Muqtadir — Daftar SKU &amp; Tier</h3>
+        </div>
+        <button id="close-catalog-modal" type="button" class="p-2 rounded-lg text-slate-500 hover:bg-slate-100" aria-label="Tutup">✕</button>
+      </div>
+
+      <div id="catalog-modal-body" class="py-4 space-y-3 text-sm">
+        <!-- Populated via JS -->
+      </div>
+
+      <div class="pt-4 border-t border-slate-100 flex flex-wrap justify-end gap-2.5">
+        <button id="print-catalog-btn" type="button" class="px-4 py-2.5 rounded-xl border border-slate-300 text-slate-800 font-bold text-sm hover:bg-slate-100">
+          Cetak / Simpan PDF
+        </button>
+        <a href="https://wa.me/6281311166227?text=Halo%20GNG%20Muqtadir%2C%20mohon%20kirimkan%20katalog%20PDF%20lengkap%20%26%20pricelist%20B2B." target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-navy-950 font-extrabold text-sm">
+          Minta PDF Lengkap via WA
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      // Product Catalog Data (Indonesian IDR base prices)
+      const PRODUCTS = [
+        {
+          id: 'cat-3t',
+          category: 'kucing',
+          categoryLabel: 'Kandang Kucing',
+          sku: 'GM-CAT-3T',
+          name: 'Kandang Kucing Tingkat 3 Lipat',
+          spec: '60×40×90 cm • Powder Coating Oven • Tray ABS',
+          basePrice: 229000,
+          moq: 'Min. 6 unit',
+          tag: 'Best Seller Petshop'
+        },
+        {
+          id: 'cat-2t',
+          category: 'kucing',
+          categoryLabel: 'Kandang Kucing',
+          sku: 'GM-CAT-2T',
+          name: 'Kandang Kucing Tingkat 2 Premium',
+          spec: '60×42×60 cm • Spot Welding Rapat • Dual Door',
+          basePrice: 135000,
+          moq: 'Min. 10 unit',
+          tag: 'Fast Moving'
+        },
+        {
+          id: 'chk-lipat',
+          category: 'ayam',
+          categoryLabel: 'Kandang Ayam 80x80',
+          sku: 'GM-CHK-LPT',
+          name: 'Kandang Ayam Lipat Galvanis',
+          spec: '80×80×80 cm • Kawat Galvanis • Hemat Ongkir',
+          basePrice: 128000,
+          moq: 'Min. 15 unit',
+          tag: 'Favorit Agen'
+        },
+        {
+          id: 'chk-piramida',
+          category: 'ayam',
+          categoryLabel: 'Kandang Ayam',
+          sku: 'GM-CHK-PRM',
+          name: 'Kandang Ayam Piramida / Baterai',
+          spec: 'Modular 3-4 Pintu • Anti Karat • Aliran Bersih',
+          basePrice: 95000,
+          moq: 'Min. 5 set',
+          tag: 'Peternakan'
+        },
+        {
+          id: 'chk-box',
+          category: 'ayam',
+          categoryLabel: 'Kandang Ayam',
+          sku: 'GM-CHK-BOX',
+          name: 'Kandang Ayam Box DOC / Grower',
+          spec: '90×60×50 cm • Rangka Kokoh • Ventilasi Optimal',
+          basePrice: 185000,
+          moq: 'Min. 10 unit',
+          tag: 'Stok Stabil'
+        },
+        {
+          id: 'brd-aviary',
+          category: 'burung',
+          categoryLabel: 'Sangkar Burung',
+          sku: 'GM-BRD-AV',
+          name: 'Sangkar Burung Besi Presisi',
+          spec: 'Jarak Jeruji Seragam • Coating Anti Karat • Tatakan Tarik',
+          basePrice: 129000,
+          moq: 'Min. 12 unit',
+          tag: 'Display Ready'
+        }
+      ];
+
+      // Distribution Corridors Data
+      const CORRIDORS = {
+        jawa: {
+          title: 'Jabodetabek & Pulau Jawa',
+          eta: '1–3 Hari Kerja',
+          desc: 'Pengiriman tercepat dengan armada kargo & truk reguler ke Jakarta, Bekasi, Tangerang, Bandung, Semarang, Surabaya, dan kota besar di Pulau Jawa.'
+        },
+        sumatra: {
+          title: 'Koridor Sumatra',
+          eta: '3–6 Hari Kerja',
+          desc: 'Distribusi rutin ke Lampung, Palembang, Jambi, Pekanbaru, Padang, dan Medan dengan packing lipat efisien.'
+        },
+        kalimantan: {
+          title: 'Koridor Kalimantan',
+          eta: '4–8 Hari Kerja',
+          desc: 'Pengiriman lintas pelabuhan & darat ke Pontianak, Banjarmasin, Palangkaraya, Balikpapan, dan Samarinda.'
+        },
+        sulawesi: {
+          title: 'Koridor Sulawesi',
+          eta: '5–9 Hari Kerja',
+          desc: 'Pasokan kontainer/kargo laut ke Makassar, Palu, Kendari, dan Manado untuk agen & jaringan petshop.'
+        },
+        'bali-nusra': {
+          title: 'Bali & Nusa Tenggara',
+          eta: '2–5 Hari Kerja',
+          desc: 'Jalur cepat ke Denpasar, Mataram, dan Kupang dengan perlindungan sudut rangka anti penyok.'
+        },
+        papua: {
+          title: 'Koridor Papua',
+          eta: '7–14 Hari Kerja',
+          desc: 'Koordinasi kargo khusus ke Jayapura, Sorong, dan Timika untuk kebutuhan proyek & distributor besar.'
+        }
+      };
+
+      // State
+      let activeCategory = 'all';
+      let activeCorridor = 'jawa';
+
+      // Format IDR
+      function formatIDR(amount) {
+        return new Intl.NumberFormat('id-ID', {
+          style: 'currency',
+          currency: 'IDR',
+          maximumFractionDigits: 0
+        }).format(amount);
+      }
+
+      // Compute Wholesale / Agent Tier Discount
+      function getTierInfo(qty) {
+        const safeQty = Math.max(1, Number(qty) || 1);
+        if (safeQty >= 100) {
+          return { discount: 0.22, label: 'Diskon 22%', badge: 'Tier Distributor', activeCard: 3 };
+        }
+        if (safeQty >= 25) {
+          return { discount: 0.15, label: 'Diskon 15%', badge: 'Tier Agen', activeCard: 2 };
+        }
+        if (safeQty >= 10) {
+          return { discount: 0.08, label: 'Diskon 8%', badge: 'Tier Grosir', activeCard: 1 };
+        }
+        return { discount: 0, label: 'Diskon 0%', badge: 'Tier Retail', activeCard: 0 };
+      }
+
+      // Render Product Grid
+      function renderProducts() {
+        const grid = document.getElementById('product-grid');
+        const filtered = activeCategory === 'all'
+          ? PRODUCTS
+          : PRODUCTS.filter((p) => p.category === activeCategory);
+
+        grid.innerHTML = filtered.map((item) => `
+          <article class="bg-white rounded-2xl border border-slate-200 p-5 shadow-card hover:border-amber-400/70 transition flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-1 rounded-lg bg-navy-900 text-amber-400 text-[11px] font-bold">
+                  ${item.categoryLabel}
+                </span>
+                <span class="text-[11px] font-semibold text-slate-500">${item.sku}</span>
+              </div>
+              <h3 class="text-lg font-extrabold text-navy-900 leading-snug">${item.name}</h3>
+              <p class="text-xs sm:text-sm text-slate-600 mt-1.5">${item.spec}</p>
+            </div>
+
+            <div class="mt-5 pt-4 border-t border-slate-100 flex items-end justify-between gap-3">
+              <div>
+                <div class="text-[11px] text-slate-500 font-medium">${item.moq} • ${item.tag}</div>
+                <div class="text-base sm:text-lg font-extrabold text-navy-900">
+                  ${formatIDR(item.basePrice)} <span class="text-xs font-normal text-slate-500">/ unit</span>
+                </div>
+              </div>
+              <button
+                type="button"
+                data-select-product="${item.id}"
+                class="select-prod-btn px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-amber-500 hover:text-navy-950 text-navy-900 text-xs font-extrabold transition shrink-0"
+              >
+                Hitung Tier
+              </button>
+            </div>
+          </article>
+        `).join('');
+
+        // Bind select buttons
+        grid.querySelectorAll('.select-prod-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const prodId = btn.getAttribute('data-select-product');
+            const calcSelect = document.getElementById('calc-product');
+            calcSelect.value = prodId;
+            updateCalculator();
+            calcSelect.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          });
+        });
+      }
+
+      // Populate Select Dropdowns
+      function populateSelects() {
+        const calcSelect = document.getElementById('calc-product');
+        const rfqSelect = document.getElementById('rfq-sku');
+        const optionsHtml = PRODUCTS.map(
+          (p) => `<option value="${p.id}">${p.sku} — ${p.name} (${formatIDR(p.basePrice)})</option>`
+        ).join('');
+        calcSelect.innerHTML = optionsHtml;
+        rfqSelect.innerHTML = optionsHtml;
+      }
+
+      // Update Calculator
+      function updateCalculator() {
+        const prodId = document.getElementById('calc-product').value;
+        const qtyInput = document.getElementById('calc-qty');
+        const qty = Math.max(1, Number(qtyInput.value) || 1);
+        const product = PRODUCTS.find((p) => p.id === prodId) || PRODUCTS[0];
+        const tier = getTierInfo(qty);
+
+        const unitPrice = Math.round(product.basePrice * (1 - tier.discount));
+        const totalPrice = unitPrice * qty;
+
+        document.getElementById('tier-badge').textContent = tier.badge;
+        document.getElementById('calc-discount-label').textContent = tier.label;
+        document.getElementById('calc-base-price').textContent = formatIDR(product.basePrice);
+        document.getElementById('calc-unit-price').textContent = formatIDR(unitPrice);
+        document.getElementById('calc-total-price').textContent = formatIDR(totalPrice);
+
+        // Highlight active tier card
+        [1, 2, 3].forEach((num) => {
+          const card = document.getElementById(`tier-card-${num}`);
+          if (num === tier.activeCard) {
+            card.className = 'p-2 rounded-lg border-2 border-amber-500 bg-amber-50';
+          } else {
+            card.className = 'p-2 rounded-lg border border-slate-200 bg-slate-50';
+          }
+        });
+      }
+
+      // Render Corridor Buttons & Sync Map
+      function renderCorridors() {
+        const container = document.getElementById('corridor-list');
+        container.innerHTML = Object.entries(CORRIDORS).map(([key, info]) => {
+          const isActive = key === activeCorridor;
+          return `
+            <button
+              type="button"
+              data-corridor="${key}"
+              class="corridor-btn text-left p-3.5 rounded-xl border transition ${
+                isActive
+                  ? 'bg-navy-900 text-white border-navy-900 shadow-sm'
+                  : 'bg-white text-slate-800 border-slate-200 hover:border-amber-400'
+              }"
+            >
+              <div class="font-bold text-sm">${info.title}</div>
+              <div class="text-xs ${isActive ? 'text-amber-300' : 'text-slate-500'} mt-0.5">${info.eta}</div>
+            </button>
+          `;
+        }).join('');
+
+        // Sync SVG region fills
+        document.querySelectorAll('.map-region').forEach((path) => {
+          const region = path.getAttribute('data-corridor');
+          path.setAttribute('fill', region === activeCorridor ? '#f59e0b' : '#cbd5e1');
+        });
+
+        const selected = CORRIDORS[activeCorridor];
+        document.getElementById('selected-corridor-title').textContent = selected.title;
+        document.getElementById('selected-corridor-eta').textContent = selected.eta;
+        document.getElementById('selected-corridor-desc').textContent = selected.desc;
+
+        container.querySelectorAll('.corridor-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            activeCorridor = btn.getAttribute('data-corridor');
+            renderCorridors();
+          });
+        });
+      }
+
+      // Build RFQ WhatsApp Message
+      function buildRFQMessage() {
+        const name = (document.getElementById('rfq-name').value || '[Nama PIC]').trim();
+        const business = (document.getElementById('rfq-business').value || '[Nama Petshop/Agen]').trim();
+        const city = (document.getElementById('rfq-city').value || '[Kota/Provinsi]').trim();
+        const role = document.getElementById('rfq-role').value;
+        const skuId = document.getElementById('rfq-sku').value;
+        const qty = Math.max(1, Number(document.getElementById('rfq-qty').value) || 1);
+        const notes = (document.getElementById('rfq-notes').value || '-').trim();
+
+        const product = PRODUCTS.find((p) => p.id === skuId) || PRODUCTS[0];
+        const tier = getTierInfo(qty);
+        const estUnit = Math.round(product.basePrice * (1 - tier.discount));
+        const estTotal = estUnit * qty;
+
+        return [
+          'Halo Tim GNG Muqtadir, saya ingin mengajukan RFQ:',
+          `• PIC: ${name}`,
+          `• Usaha: ${business} (${role})`,
+          `• Tujuan Kirim: ${city}`,
+          `• Produk: ${product.sku} - ${product.name}`,
+          `• Kuantitas: ${qty} unit (${tier.badge})`,
+          `• Estimasi Total: ${formatIDR(estTotal)}`,
+          `• Catatan: ${notes}`
+        ].join('\n');
+      }
+
+      function updateRFQPreview() {
+        document.getElementById('rfq-preview').textContent = buildRFQMessage();
+      }
+
+      // Catalog Modal
+      function openCatalogModal() {
+        const body = document.getElementById('catalog-modal-body');
+        body.innerHTML = PRODUCTS.map((p) => `
+          <div class="flex items-center justify-between gap-3 p-3 rounded-xl bg-slate-50 border border-slate-200">
+            <div>
+              <div class="font-bold text-navy-900">${p.sku} — ${p.name}</div>
+              <div class="text-xs text-slate-600">${p.spec} • ${p.moq}</div>
+            </div>
+            <div class="text-right shrink-0">
+              <div class="font-extrabold text-navy-900">${formatIDR(p.basePrice)}</div>
+              <div class="text-[11px] text-amber-700 font-semibold">Diskon s/d 22%</div>
+            </div>
+          </div>
+        `).join('');
+        document.getElementById('catalog-modal').classList.remove('hidden');
+      }
+
+      function closeCatalogModal() {
+        document.getElementById('catalog-modal').classList.add('hidden');
+      }
+
+      // Event Listeners Init
+      document.addEventListener('DOMContentLoaded', () => {
+        populateSelects();
+        renderProducts();
+        updateCalculator();
+        renderCorridors();
+        updateRFQPreview();
+
+        // Category filter buttons
+        document.querySelectorAll('.filter-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            activeCategory = btn.getAttribute('data-category');
+            document.querySelectorAll('.filter-btn').forEach((b) => {
+              const isCurrent = b === btn;
+              b.className = isCurrent
+                ? 'filter-btn px-4 py-2.5 rounded-xl text-sm font-bold bg-navy-900 text-white shadow-sm transition'
+                : 'filter-btn px-4 py-2.5 rounded-xl text-sm font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition';
+            });
+            renderProducts();
+          });
+        });
+
+        // Calculator events
+        document.getElementById('calc-product').addEventListener('change', updateCalculator);
+        document.getElementById('calc-qty').addEventListener('input', updateCalculator);
+        document.querySelectorAll('.qty-preset').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            document.getElementById('calc-qty').value = btn.getAttribute('data-qty');
+            updateCalculator();
+          });
+        });
+
+        // Apply calculator to RFQ
+        document.getElementById('btn-apply-to-rfq').addEventListener('click', () => {
+          document.getElementById('rfq-sku').value = document.getElementById('calc-product').value;
+          document.getElementById('rfq-qty').value = document.getElementById('calc-qty').value;
+          updateRFQPreview();
+          document.getElementById('rfq-section').scrollIntoView({ behavior: 'smooth' });
+        });
+
+        // Map SVG clicks
+        document.querySelectorAll('.map-region').forEach((region) => {
+          region.addEventListener('click', () => {
+            const key = region.getAttribute('data-corridor');
+            if (CORRIDORS[key]) {
+              activeCorridor = key;
+              renderCorridors();
+            }
+          });
+        });
+
+        // RFQ form live preview & submit
+        ['rfq-name', 'rfq-business', 'rfq-city', 'rfq-role', 'rfq-sku', 'rfq-qty', 'rfq-notes'].forEach((id) => {
+          document.getElementById(id).addEventListener('input', updateRFQPreview);
+          document.getElementById(id).addEventListener('change', updateRFQPreview);
+        });
+
+        document.getElementById('rfq-form').addEventListener('submit', (e) => {
+          e.preventDefault();
+          const msg = buildRFQMessage();
+          const waUrl = `https://wa.me/6281311166227?text=${encodeURIComponent(msg)}`;
+          const feedback = document.getElementById('rfq-feedback');
+          feedback.textContent = 'Pesan RFQ siap. Membuka WhatsApp 0813-1116-6227...';
+          feedback.classList.remove('hidden');
+          window.open(waUrl, '_blank', 'noopener,noreferrer');
+        });
+
+        document.getElementById('btn-copy-rfq').addEventListener('click', () => {
+          const msg = buildRFQMessage();
+          const temp = document.createElement('textarea');
+          temp.value = msg;
+          document.body.appendChild(temp);
+          temp.select();
+          document.execCommand('copy');
+          document.body.removeChild(temp);
+
+          const feedback = document.getElementById('rfq-feedback');
+          feedback.textContent = 'Teks RFQ berhasil disalin ke clipboard.';
+          feedback.classList.remove('hidden');
+        });
+
+        // Catalog modal triggers
+        ['btn-download-catalog-top', 'btn-download-catalog-hero', 'btn-download-catalog-mobile'].forEach((id) => {
+          const el = document.getElementById(id);
+          if (el) el.addEventListener('click', openCatalogModal);
+        });
+        document.getElementById('close-catalog-modal').addEventListener('click', closeCatalogModal);
+        document.getElementById('print-catalog-btn').addEventListener('click', () => window.print());
+        document.getElementById('catalog-modal').addEventListener('click', (e) => {
+          if (e.target.id === 'catalog-modal') closeCatalogModal();
+        });
+
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+          document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
